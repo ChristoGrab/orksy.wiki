@@ -8,6 +8,8 @@ Visit any of the links below for more information on Orksy's design layout:
 
 ### [Site Features](https://github.com/ChristoGrab/orksy/wiki/Site-Features)
 
+### [Wireframes](https://github.com/ChristoGrab/orksy/wiki/Wireframes)
+
 ### Backend API Routes (coming soon)
 
 ### Frontend Store Shape (coming soon)
