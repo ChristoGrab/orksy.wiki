@@ -2,7 +2,7 @@ Welcome to the Orksy wiki!  Orksy is an e-commerce site themed after the adorabl
 
 Visit any of the links below for more information on Orksy's design layout:
 
-### [DB Schema](https://github.com/ChristoGrab/orksy/wiki#db-schema)
+### [DB Schema](https://github.com/ChristoGrab/orksy/wiki/DB-Schema)
 
 ### [User Stories](https://github.com/ChristoGrab/orksy/wiki#user-stories)
 
