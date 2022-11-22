@@ -4,9 +4,9 @@ Visit any of the links below for more information on Orksy's design layout:
 
 ### [DB Schema](https://github.com/ChristoGrab/orksy/wiki/DB-Schema)
 
-### [User Stories](https://github.com/ChristoGrab/orksy/wiki#user-stories)
+### [User Stories](https://github.com/ChristoGrab/orksy/wiki/User-Stories)
 
-### [Site Features]
+### [Site Features](https://github.com/ChristoGrab/orksy/wiki/Site-Features)
 
 ### Backend API Routes (coming soon)
 
