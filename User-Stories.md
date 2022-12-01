@@ -2,22 +2,23 @@
 
 ## Users
 
+### Sign in
+
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+  * When I'm on the `Sign In` modal:
+    * I would like to be able to enter my email and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the sign in form.
+  * When I enter invalid data on the sign in form:
+    * I would like the website to inform me of the validations I failed to pass.
+
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
+  * When I'm on the `sign in` modal:
+    * I would like to be able to hit the register button to redirect me to the "sign up" modal
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass.
-
-### Log in
-
-* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-  * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass.
 
 ### Demo User
