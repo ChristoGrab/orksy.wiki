@@ -10,4 +10,4 @@ Visit any of the links below for more information on Orksy's design layout:
 
 ### [Wireframes](https://github.com/ChristoGrab/orksy/wiki/Wireframes)
 
-### [Instructions for Running App Locally]
+### [Instructions for Running App Locally](https://github.com/ChristoGrab/orksy/wiki/Instructions-for-Running-App-Locally)
