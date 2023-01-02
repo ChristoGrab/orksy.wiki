@@ -10,6 +10,4 @@ Visit any of the links below for more information on Orksy's design layout:
 
 ### [Wireframes](https://github.com/ChristoGrab/orksy/wiki/Wireframes)
 
-### Backend API Routes (coming soon)
-
-### Frontend Store Shape (coming soon)
+### [Instructions for Running App Locally]
