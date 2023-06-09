@@ -5,12 +5,7 @@
 ```
 pipenv lock -r > requirements.txt
 ```
-
--In the "react-app" directory, run the following installs:
-```
-npm install
-```
--Create a .env file in the root of your backend directory to replicate the env.example file. 
+-Create a .env file in the root of your backend directory and copy the to replicate the env.example file. 
 
 -In the root directory, after completing all the installs, run the following commands:
 ```
@@ -18,7 +13,15 @@ pipenv shell
 pipenv run flask run
 ```
 
--In the "react-app" directory, after completing all the installs, run the following command: 
+- Open a second terminal and navigate to the "react-app" directory
+- In the "react-app" directory, run the following installs:
+
+```
+npm install
+```
+
+-After completing all the installs, run the following command: 
+
 ```
 npm start
 ```
