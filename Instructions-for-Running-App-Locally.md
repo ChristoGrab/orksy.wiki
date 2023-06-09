@@ -1,5 +1,5 @@
 ## Instructions on how to run this website locally
--Git Clone Repo
+- Clone the repository to a local repo
 
 -In the root directory, run the following installs:
 ```
@@ -15,7 +15,7 @@ npm install
 -In the root directory, after completing all the installs, run the following commands:
 ```
 pipenv shell
-flask run
+pipenv run flask run
 ```
 
 -In the "react-app" directory, after completing all the installs, run the following command: 
