@@ -1,7 +1,7 @@
 # Wireframes
 
 ## Landing Page
-![Landing Page](https://user-images.githubusercontent.com/108154848/203220013-772af84c-77fd-4035-8570-aa02d4a0cec4.png)
+![Landing Page](https://github.com/ChristoGrab/orksy/assets/108154848/fc357a72-07ee-4863-a553-22d6079504f4)
 
 ## Log In Modal
 ![Sign In Modal](https://user-images.githubusercontent.com/108154848/203217661-41a7bbc6-4f50-4aaf-b0c7-36d4af72cf16.png)
